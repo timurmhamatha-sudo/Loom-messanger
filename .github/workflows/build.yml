@@ -20,4 +20,4 @@ jobs:
         run: npm install
 
       - name: Setup Expo
-        run: npx eas-cli@latest build --platform android --profile preview --non-interactive
+        run: npx eas-cli@
