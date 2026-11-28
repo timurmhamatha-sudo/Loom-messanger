@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Loom",
+    "slug": "loom-messenger",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.loom.messenger"
+    },
+    "plugins": [
+      "expo-sqlite"
+    ]
+  }
+}
