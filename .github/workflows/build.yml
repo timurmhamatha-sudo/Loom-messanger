@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Get source
+      - name: Checkout
         uses: actions/checkout@v4
 
       - name: Setup Node
@@ -19,5 +19,7 @@ jobs:
       - name: Install dependencies
         run: npm install
 
-      - name: Setup Expo
-        run: npx eas-cli@
+      - name: Build APK
+        run: npx eas-cli@latest build --platform android --profile preview --non-interactive
+        env:
+          EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
